@@ -1,0 +1,9 @@
+# Frontend dependencies
+# Streamlit UI for RAG application
+
+streamlit
+
+# Note: Frontend imports from backend, so backend dependencies 
+# must also be installed. Run from project root:
+#   pip install -r backend/requirements.txt
+#   pip install -r frontend/requirements.txt

@@ -1,0 +1,21 @@
+# Core LangChain dependencies
+langchain-community
+langchain-google-genai
+langchain-text-splitters
+langchain-core
+
+# Vector database
+faiss-cpu
+
+# Document processing
+pypdf
+
+# Embeddings
+fastembed
+
+# Utilities
+requests
+python-dotenv
+
+# Frontend
+streamlit
